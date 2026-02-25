@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560019024190",
+    "project_id": "practicalogin-347bc",
+    "storage_bucket": "practicalogin-347bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560019024190:android:c48354ea1c666ede2b246f",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-iUSUcbXcm1gGwLErkOjoz8Hz6AT-TsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
